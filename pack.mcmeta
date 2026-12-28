@@ -1,7 +1,12 @@
 {
     "pack": {
-        "min_format": 121,
-        "max_format": 121,
+        "min_format": [
+            101,
+            1
+        ],
+        "max_format": [
+            129
+        ],
         "description": [
             {
                 "text": "Makes it so all leaves have the same sapling drop rate!",
